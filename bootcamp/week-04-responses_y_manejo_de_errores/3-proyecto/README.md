@@ -1,5 +1,11 @@
 # 🚀 Proyecto Semana 04: API con Responses y Manejo de Errores
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🏛️ Tu Dominio Asignado
 
 **Dominio**: `[El instructor te asignará tu dominio único]`
